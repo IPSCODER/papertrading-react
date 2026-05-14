@@ -8,7 +8,7 @@ const config: Config = {
     "\\.(css|less|scss|sass)$": "identity-obj-proxy",
   },
 
-  setupFilesAfterEnv: ["<rootDir>/src/tests/setupTests.ts"],
+  setupFilesAfterEnv: ["<rootDir>/src/tests/setup.ts"],
 
   testMatch: ["<rootDir>/src/**/*.(test|spec).(ts|tsx)"],
 };
